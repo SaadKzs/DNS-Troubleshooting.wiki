@@ -7,10 +7,6 @@
 * 
 * 
 
-### Collecte des symptômes :
-
-* 
-* 
 
 
 ## Description du problème : 
