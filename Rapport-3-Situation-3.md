@@ -34,7 +34,8 @@ Quand ca sera fait le dns enverra les requete vers le SOA, en mettant l'adresse 
 
 ![Capture d'écran 2024-11-29 003142](https://github.com/user-attachments/assets/649f12d5-2f2c-4f5d-bb6f-649c53b322dd)
 
-* Maintenant que c'est configuré on peut relancer la machine et aller tester le ping 
+### * Maintenant que c'est configuré on peut relancer la machine et aller tester le ping 
+
 ![Capture d'écran 2024-11-29 003231](https://github.com/user-attachments/assets/06f9a5df-4ea7-47e6-ace3-5dc1cbd25cfb)
 
 ![Capture d'écran 2024-11-29 003319](https://github.com/user-attachments/assets/8a1931cc-2358-46aa-89d1-b963274fdfe5)
