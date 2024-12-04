@@ -26,7 +26,7 @@ Profil de l eleve : Zebiri Saad 2TM2
 
 En lancant les machines et en utilisant les ping et le dig nous avons pu comprendre que le probleme venait de la recursion du DNS, le probleme se trouvait dans le fichier **named.conf** du resolveur ou l adresse ip du reseau n etait pas la bonne plage d adresse, nous avions **_192.168.1.0/24_**
 
-Nous avions un autre soucis concernant l adresse ip de mon client qui etait pas configure.
+
 
 ## Proposition de solution : 
 
@@ -35,17 +35,9 @@ Pour l adresse ip si le dhcp fonctionne bien il faut juste taper Ip addr pour qu
 
 ## mise en pratique de la solution :
 
-![Capture d'écran 2024-11-27 143810](https://github.com/user-attachments/assets/8d8d7735-4c73-47bf-8c5e-72080ca831fd)
 
-Le dhcp est maintenant actif, on peut partir lancer soa et le resolveur avec la commande named
 
-### j ai attribue grace au dhcp une add ip a mon client :
 
-![Capture d'écran 2024-11-27 143925](https://github.com/user-attachments/assets/13268ac2-908a-45f4-99e4-da3549b1e4d5)
-
-**premier probleme regler **
-
-### Suite à ça on peut verifier les differentes connexion avec la commande dig qui verifie la connectivité avec le dns :
 
 
 ![Capture d'écran 2024-11-27 143123](https://github.com/user-attachments/assets/e224a03f-f644-48b7-9220-ccd22c1dd493)
