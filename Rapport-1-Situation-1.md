@@ -4,12 +4,11 @@
 
 ## Symptômes observés :
 
-* Ma machine direction n avait pas d adresse dedie par dhcp 
 * Les commandes ping www.google.com et ping www.woodytoys.com retournent des erreurs indiquant une défaillance de la résolution DNS (Temporary failure in name resolution).
 
 ### Collecte des symptômes :
 
-* Le serveur DHCP ne fonctionne pas ou n'attribue pas correctement d'adresses IP ou n etais pas encore allume 
+
 * Le serveur DNS (resolver) n'est pas accessible ou mal configuré.
 ![Capture d'écran 2024-11-27 140513](https://github.com/user-attachments/assets/e49d7b4c-cec5-4d86-9f90-bcb631797a78)
 
