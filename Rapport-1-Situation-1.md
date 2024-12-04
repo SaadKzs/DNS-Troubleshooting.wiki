@@ -6,7 +6,7 @@ Profil de l eleve : Zebiri Saad 2TM2
 
 ## Symptômes observés :
 
-* Les commandes ping www.google.com et ping www.woodytoys.com retournent des erreurs indiquant une défaillance de la résolution DNS (Temporary failure in name resolution).
+* Les commandes ping www.google.com et ping www.woodytoys.com retournent des erreurs indiquant (Temporary failure in name resolution).
 
 ### Collecte des symptômes :
 
