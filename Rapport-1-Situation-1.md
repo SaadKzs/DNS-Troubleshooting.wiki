@@ -11,12 +11,12 @@ Profil de l eleve : Zebiri Saad 2TM2
 ### Collecte des symptômes :
 
 
-
+### on peut voir que les ping ne fonctionnent pas.
 
 ![Capture d'écran 2024-11-27 140513](https://github.com/user-attachments/assets/e49d7b4c-cec5-4d86-9f90-bcb631797a78)
 
 
-### on peut voir que les ping ne fonctionnent pas.
+
 * J ai decidé de lancer une requete wireshark et on peut voir
 ![Capture d'écran 2024-12-04 202503](https://github.com/user-attachments/assets/e70e134e-a607-4226-884b-9af142c84519)
 
