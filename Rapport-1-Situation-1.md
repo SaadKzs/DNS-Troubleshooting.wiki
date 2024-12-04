@@ -35,7 +35,7 @@ L'image qui suit indique que le serveur DNS est correctement configuré pour éc
 
 ## Proposition de solution : 
 
-Concernant la recursion nous devons aller verifier les parametre dans les options du named.conf plus precisement dans le allow-recursion et de redemarrer le resolveur en mettant ps -A et kill pour arreter le programme, pour enfin relancer le resolveur avec `named `. 
+Concernant la recursion nous devons aller verifier les parametre dans les options du named.conf plus precisement dans le allow-recursion et de redemarrer le resolveur en mettant ps -A et kill pour arreter le programme, pour enfin relancer le resolveur avec `named.conf `. 
 
 
 ## mise en pratique de la solution :
