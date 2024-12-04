@@ -21,6 +21,7 @@
 
 
 * En allant verifier le fichier `named.conf` dans le `bind` du résolveur on peut constater qu'il n'y a pas de `zone woodytoys.lab` configuré, sans ça le résolveur ne redirigeait pas les requêtes vers le SOA (192.168.0.3)
+
 ![Capture d'écran 2024-11-29 003027](https://github.com/user-attachments/assets/b2b3fdc7-7cc3-4799-94e0-081620b1325b)
 
 
