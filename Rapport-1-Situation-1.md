@@ -35,13 +35,13 @@ L'image qui suit indique que le serveur DNS est correctement configuré pour éc
 
 ## Proposition de solution : 
 
-Concernant la recursion nous avons juste a rajouter la plage **_192.168.0.0/24_** dans le allow-recursion dans le named.conf et de redemarrer le resolveur en mettant ps -A et kill pour arreter le programme et relancer par la suite en tapant named 
-Pour l adresse ip si le dhcp fonctionne bien il faut juste taper Ip addr pour qu une add ip soit configurer. 
+Concernant la recursion nous devons aller verifier les parametre dans les options du named.conf plus precisement dans le allow-recursion et de redemarrer le resolveur en mettant ps -A et kill pour arreter le programme, pour enfin relancer le resolveur avec `named `. 
+
 
 ## mise en pratique de la solution :
 
 
-#### en allant verifier le named.conf dans le resolveur on realise que l add ip dans allow-recursion est mauvaise 
+#### en allant verifier le named.conf dans le resolveur on realise que l add ip dans allow-recursion est mauvaise, il y autorise seulement sa propre machine avec `127.0.0.1` et le sous reseau `192.168.1.0` alors que nous avons besoin que le reseau `192.168.0.0` sois autorisé
 
 #### le serveur DNS donc était mal configuré pour autoriser les requêtes récursives sur le réseau 192.168.0.0/24
 
@@ -58,6 +58,6 @@ Pour l adresse ip si le dhcp fonctionne bien il faut juste taper Ip addr pour qu
 ![Capture d'écran 2024-11-27 152020](https://github.com/user-attachments/assets/267d0478-4256-4d3d-ab75-01ede34565f8)
 ![Capture d'écran 2024-11-27 144134](https://github.com/user-attachments/assets/e709db78-c330-493a-ae62-19ee1e12587f)
 
-(jme suis trompe en pingant .be et pas .lab c est pour cela que j ai mis 2 screens concernant les ping )
+
 
 
