@@ -17,12 +17,14 @@ Profil de l eleve : Zebiri Saad 2TM2
 
 
 
-* J ai decidé de lancer une requete wireshark et on peut voir
+* J ai decidé de lancer une requete wireshark et sur wireshark, nous observons que le client `192.168.0.10` envoie des requêtes DNS au résolveur `192.168.0.2` pour des enregistrements de type A et AAAA, notamment pour les domaines `www.google.com` et `www.woodytoys.lab`. Cependant, le résolveur répond avec le statut REFUSED, ce qui indique un rejet des requêtes. Les paquets montrent aussi que la récursion est désactivée sur le résolveur, du coup il ne peut plus traiter les demandes ou interroger d autres serveurs pour obtenir les informations manquantes. 
 ![Capture d'écran 2024-12-04 202503](https://github.com/user-attachments/assets/e70e134e-a607-4226-884b-9af142c84519)
 
 
 
 ## Description du problème : 
+
+![Capture d'écran 2024-11-27 143123](https://github.com/user-attachments/assets/e224a03f-f644-48b7-9220-ccd22c1dd493)
 
 En lancant les machines et en utilisant les ping et le dig nous avons pu comprendre que le probleme venait de la recursion du DNS, le probleme se trouvait dans le fichier **named.conf** du resolveur ou l adresse ip du reseau n etait pas la bonne plage d adresse, nous avions **_192.168.1.0/24_**
 
@@ -39,8 +41,6 @@ Pour l adresse ip si le dhcp fonctionne bien il faut juste taper Ip addr pour qu
 
 
 
-
-![Capture d'écran 2024-11-27 143123](https://github.com/user-attachments/assets/e224a03f-f644-48b7-9220-ccd22c1dd493)
 
 #### en allant verifier le named.conf dans le resolveur on realise que l add ip dans allow-recursion est mauvaise 
 
