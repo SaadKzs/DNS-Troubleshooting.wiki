@@ -26,9 +26,12 @@ Profil de l eleve : Zebiri Saad 2TM2
 
 ![Capture d'écran 2024-11-27 143123](https://github.com/user-attachments/assets/e224a03f-f644-48b7-9220-ccd22c1dd493)
 
-En lancant les machines et en utilisant les` ping` et `wireshark`, `dig` et `nslookup` qui tous les trois renvoyaient une erreur `(REFUSED)` nous avons pu comprendre que le probleme venait de la recursion du DNS, le probleme se trouvait dans le fichier **named.conf** du resolveur ou l adresse ip du reseau n etait pas la bonne plage d adresse, nous avions **_192.168.1.0/24_**
+En lancant les machines et en utilisant les` ping` et `wireshark`, `dig` et `nslookup` qui tous les trois renvoyaient une erreur `(REFUSED)` nous avons pu comprendre que le probleme venait de la recursion du DNS, la premiere chose a laquelle nous devons penser est le fichier **named.conf** du resolveur qui est surement le probleme, nous devons verifier qu'il est bien configuré.
+
+L'image qui suit indique que le serveur DNS est correctement configuré pour écouter les requêtes sur les interfaces `127.0.0.1` et réseau local `192.168.0.2`, et est prêt à recevoir des requêtes sur les ports standards du DNS (53 en TCP et UDP). Le fait qu'il écoute sur ces adresses montre qu'il peut recevoir des requêtes des clients internes et fournir des réponses si la configuration est correcte.
 
 
+![image](https://github.com/user-attachments/assets/a7d4d64b-7fd3-460a-a645-e3317310c23b)
 
 ## Proposition de solution : 
 
