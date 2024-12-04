@@ -31,9 +31,9 @@ Comme aucune zone spécifique n'était définie pour le domaine `woodytoys.lab`,
 
 ## Proposition de solution : 
 
-Pour résoudre ce problème, il a suffi d’ajouter une zone woodytoys.lab dans le fichier named.conf du résolveur, puis de redémarrer le service à l’aide des commandes kill et named. Cette zone a été configurée pour rediriger les requêtes vers le SOA en spécifiant son adresse IP dans les forwarders et en définissant le type de zone sur forward, le SOA étant configuré en mode master.
+Pour résoudre ce problème, il a suffi d’ajouter une `zone woodytoys.lab` dans le fichier `named.conf` du **résolveur**, puis de redémarrer le service à l’aide des commandes `kill` et `named`. Cette zone a été configurée pour rediriger les requêtes vers le SOA en spécifiant son adresse IP dans les forwarders et en définissant le type de zone sur forward, le `SOA `étant configuré en mode master.
 
-Une fois ces modifications apportées, les pings ont commencé à fonctionner normalement. Ce type de problème, bien que technique, se résout assez rapidement. La commande dig s’est avérée d’une grande aide en fournissant des informations claires qui ont permis de cibler rapidement l’origine du dysfonctionnement. En vérifiant les fichiers named.conf, il a été possible de repérer et de corriger les éléments nécessaires pour rétablir le bon fonctionnement du DNS.
+Une fois ces modifications apportées, les pings ont commencé à fonctionner normalement. Ce type de problème, bien que technique, se résout assez rapidement. La commande `dig` s’est avérée d’une grande aide en fournissant des informations claires qui ont permis de cibler rapidement l’origine du dysfonctionnement. En vérifiant les fichiers `named.conf`, il a été possible de repérer et de corriger les éléments nécessaires pour rétablir le bon fonctionnement du DNS.
 
 
 
@@ -42,7 +42,7 @@ Une fois ces modifications apportées, les pings ont commencé à fonctionner no
 
 ![Capture d'écran 2024-11-29 003142](https://github.com/user-attachments/assets/649f12d5-2f2c-4f5d-bb6f-649c53b322dd)
 
-### Maintenant que c'est configuré on peut relancer la machine et aller tester le ping 
+### Maintenant que c'est configuré nous pouvons relancer la machine et aller tester le ping 
 
 ![Capture d'écran 2024-11-29 003231](https://github.com/user-attachments/assets/06f9a5df-4ea7-47e6-ace3-5dc1cbd25cfb)
 
