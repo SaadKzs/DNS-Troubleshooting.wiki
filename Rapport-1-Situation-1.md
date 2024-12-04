@@ -26,7 +26,7 @@ Profil de l eleve : Zebiri Saad 2TM2
 
 ![Capture d'écran 2024-11-27 143123](https://github.com/user-attachments/assets/e224a03f-f644-48b7-9220-ccd22c1dd493)
 
-En lancant les machines et en utilisant les ping et le dig nous avons pu comprendre que le probleme venait de la recursion du DNS, le probleme se trouvait dans le fichier **named.conf** du resolveur ou l adresse ip du reseau n etait pas la bonne plage d adresse, nous avions **_192.168.1.0/24_**
+En lancant les machines et en utilisant les` ping` et `wireshark`, `dig` et `nslookup` qui tous les trois renvoyaient une erreur `(REFUSED)` nous avons pu comprendre que le probleme venait de la recursion du DNS, le probleme se trouvait dans le fichier **named.conf** du resolveur ou l adresse ip du reseau n etait pas la bonne plage d adresse, nous avions **_192.168.1.0/24_**
 
 
 
@@ -36,10 +36,6 @@ Concernant la recursion nous avons juste a rajouter la plage **_192.168.0.0/24_*
 Pour l adresse ip si le dhcp fonctionne bien il faut juste taper Ip addr pour qu une add ip soit configurer. 
 
 ## mise en pratique de la solution :
-
-
-
-
 
 
 #### en allant verifier le named.conf dans le resolveur on realise que l add ip dans allow-recursion est mauvaise 
