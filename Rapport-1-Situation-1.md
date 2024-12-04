@@ -11,7 +11,7 @@ Profil de l eleve : Zebiri Saad 2TM2
 ### Collecte des symptômes :
 
 
-* Le serveur DNS (resolver) n'est pas accessible ou mal configuré.
+
 ![Capture d'écran 2024-11-27 140513](https://github.com/user-attachments/assets/e49d7b4c-cec5-4d86-9f90-bcb631797a78)
 
 ### on peut voir que les ping ne fonctionnent pas, suite a ça je suis partie allume le dhcp et lancée le dns et soa :
