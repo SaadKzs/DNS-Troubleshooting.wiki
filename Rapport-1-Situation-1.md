@@ -12,9 +12,16 @@ Profil de l eleve : Zebiri Saad 2TM2
 
 
 
+
 ![Capture d'écran 2024-11-27 140513](https://github.com/user-attachments/assets/e49d7b4c-cec5-4d86-9f90-bcb631797a78)
 
-### on peut voir que les ping ne fonctionnent pas, suite a ça je suis partie allume le dhcp et lancée le dns et soa :
+
+### on peut voir que les ping ne fonctionnent pas.
+* J ai decidé de lancer une requete wireshark et on peut voir
+![Capture d'écran 2024-12-04 202503](https://github.com/user-attachments/assets/e70e134e-a607-4226-884b-9af142c84519)
+
+
+
 ## Description du problème : 
 
 En lancant les machines et en utilisant les ping et le dig nous avons pu comprendre que le probleme venait de la recursion du DNS, le probleme se trouvait dans le fichier **named.conf** du resolveur ou l adresse ip du reseau n etait pas la bonne plage d adresse, nous avions **_192.168.1.0/24_**
